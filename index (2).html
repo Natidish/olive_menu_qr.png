@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="am"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0f140d">
+<title>OLIVE Women's Wellness — Menu</title>
+<style>
+:root{--bg:#0f140d;--card:#1a2217;--line:#34422d;--olive:#8fae4a;--olive2:#5f7a2c;--gold:#e6c378;--tx:#f6f3e8;--mut:#a9b49d}
+*{box-sizing:border-box;margin:0;font-family:Georgia,"Noto Sans Ethiopic",system-ui,serif}
+html{scroll-behavior:smooth;scroll-padding-top:56px}
+body{background:var(--bg);color:var(--tx);padding-bottom:96px}
+.hero{padding:44px 20px 30px;text-align:center;background:radial-gradient(circle at 50% -10%,#41571f,#0f140d 72%)}
+.hero small{letter-spacing:3px;color:var(--gold);font-size:11px}
+.hero h1{font-size:28px;margin-top:10px;letter-spacing:1px;line-height:1.2}
+.hero p{color:var(--mut);margin-top:10px;font-size:14px;font-style:italic;line-height:1.5}
+.chips{position:sticky;top:0;z-index:5;display:flex;gap:6px;overflow-x:auto;padding:10px 14px;background:rgba(15,20,13,.95);border-bottom:1px solid var(--line)}
+.chips a{flex:0 0 auto;padding:8px 13px;border:1px solid var(--line);border-radius:20px;color:var(--tx);text-decoration:none;font-size:13px;background:var(--card)}
+main{padding:16px;max-width:560px;margin:0 auto}
+h2{font-size:19px;margin:22px 0 10px}
+.perks{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.perks div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px;font-size:13px;line-height:1.4;text-align:center}
+.offer{background:linear-gradient(135deg,#2a3a1c,#1a2217);border:1px solid var(--olive2);border-radius:16px;padding:14px;margin-bottom:10px;color:var(--gold);font-size:14px;line-height:1.5}
+.pk{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:16px;margin-bottom:16px}
+.pk h3{font-size:19px;margin-top:4px}
+.badge{display:inline-block;background:var(--gold);color:#2a1d00;font-size:11px;font-weight:800;padding:3px 9px;border-radius:20px}
+.short{margin-top:8px;font-size:14px;line-height:1.5;color:#e4ead8}
+.desc{margin-top:6px;font-size:12.5px;color:var(--mut);line-height:1.5}
+.row{display:flex;justify-content:space-between;align-items:center;padding:11px 0;border-bottom:1px dashed var(--line)}
+.row:last-of-type{border:0}.row b{font-size:15px}.row small{display:block;color:var(--mut);font-size:12px;margin-top:2px}
+.save{color:var(--olive);font-weight:700}.price{font-size:18px;font-weight:700;color:var(--gold);text-align:right}.price small{color:var(--mut);font-weight:400}
+.pr{margin-top:10px}ul{list-style:none;margin-top:10px;padding-top:10px;border-top:1px solid var(--line)}
+li{font-size:13px;padding:4px 0;color:#dfe6d2}li:before{content:"✓ ";color:var(--olive);font-weight:800}
+.box{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px;line-height:1.8;font-size:14px}
+.btn{display:block;text-align:center;text-decoration:none;padding:14px;border-radius:14px;font-weight:800;font-size:15px;margin-top:10px}
+.p{background:linear-gradient(90deg,var(--olive),var(--olive2));color:#10170a}.g{background:var(--bg);border:1px solid var(--line);color:var(--tx)}
+.bar{position:fixed;bottom:0;left:0;right:0;display:flex;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom,0px));background:#141b11;border-top:1px solid var(--line)}
+.bar a{margin:0}.bar .g{flex:0 0 30%}.bar .p{flex:1}
+footer{text-align:center;color:#55624d;font-size:12px;margin-top:24px}
+</style></head><body>
+<header class="hero"><small>PREMIUM ALL-FEMALE STUDIO</small><h1>OLIVE WOMEN'S<br>WELLNESS</h1>
+<p>Body Sculpting • Meal Guidance • Lifestyle Center<br>🌿 ለሴቶች ብቻ — Exclusively for Women</p></header>
+<nav class="chips"><a href="#offers">🎁 Offers</a><a href="#group">🌸 Group</a><a href="#vip">👑 VIP</a><a href="#open">🏋🏼‍♀️ Open Gym</a><a href="#visit">📍 Visit</a></nav>
+<main>
+<div class="perks"><div>🔒<br>100% Female Privacy</div><div>🥗<br>Meal Plan Guidance</div><div>📏<br>Weekly Progress Check-Ins</div><div>🤝<br>Supportive Women's Community</div></div>
+<h2 id="offers">🎁 Special Offers</h2>
+<div class="offer">🎁 <b>FREE First-Day Consultation</b><br>ለእያንዳንዱ አዲስ አባል የመጀመሪያ ቀን Body & Nutrition Consultation ነፃ ነው።</div>
+<div class="offer">👭 <b>Group Discount: extra 10% OFF</b><br>5 እና ከዚያ በላይ አባላት ሲመዘገቡ (Group Classes & Open Gym)።</div>
+<div id="list"></div>
+<h2 id="visit">📍 Visit Us</h2>
+<div class="box">📌 <span id="addr"></span><br>📞 <a id="tel" style="color:var(--gold);text-decoration:none"></a></div>
+<a class="btn g" id="map" target="_blank" rel="noopener">🗺️ Google Maps — አድራሻውን ክፈት</a>
+<footer>© OLIVE Women's Wellness 🌿</footer>
+</main>
+<nav class="bar"><a class="btn g" id="call">📞 ደውል</a><a class="btn p" id="reg">📝 ለመመዝገብ ➜ Telegram</a></nav>
+<script>
+const CFG={bot:"https://t.me/OLIVE_WOMENS_bot?start=menu",phone:"+251982454025",map:"https://maps.app.goo.gl/N7c1nwf8kc8ZrjUF9",address:"Addis Ababa, Ethiopia"};
+const PK=[
+{id:"group",icon:"🌸",title:"Sisterhood Group Classes",badge:"★ MOST POPULAR",short:"💃 ለሴቶች ብቻ የቡድን ስፖርት፣ የአመጋገብ መመሪያ እና ሳምንታዊ ክትትል።",desc:"Energetic, supportive, expert-guided training focused on Core Reconnection, Posture & Glute Sculpting.",
+ prices:[[1,16000,"ለመሞከር ተስማሚ"],[3,39000,"ውጤት ለማየት ምርጥ ✨"],[6,66000,"ቋሚ ለውጥ"],[12,108000,"ምርጥ ዋጋ 💎"]],
+ feat:["Specialized Female Fitness Group Classes","Initial Physical & Lifestyle Assessment","Structured Female-Focused Meal Plan Guidance","Weekly Progress & Measurement Check-Ins","100% Female Privacy & Supportive Women's Community"]},
+{id:"vip",icon:"👑",title:"VIP All-Inclusive Personal Training",badge:"1-on-1 PT",short:"👑 የራስዎ ግል አሰልጣኝ፣ ለሰውነትዎ አይነት የተበጀ ፕሮግራም እና አመጋገብ።",desc:"Fully customized transformation program for your body type and goals. Includes Gym Access + Personal Trainer Fee.",
+ prices:[[1,28000,"12 Sessions + Full Gym Access"],[3,75000,"36 Sessions + Full Gym Access"]],
+ feat:["Dedicated 1-on-1 Personal Trainer","Tailored Meal Plan Guidance (adjusted to your progress)","Weekly Deep Body Measurement & Progress Tracking","1-on-1 Mindset & Lifestyle Habit Coaching","Core Stabilization, Posture Alignment & Body Sculpting"]},
+{id:"open",icon:"🏋🏼‍♀️",title:"Freedom Open Gym",badge:"",short:"🏋🏼‍♀️ በራስዎ ፍጥነት፣ በነፃነት ይለማመዱ — ሁሉም መሳሪያዎች ለእርስዎ።",desc:"Access all gym facilities and train independently at your own pace.",
+ prices:[[1,12000,"ለመሞከር ተስማሚ"],[3,30000,"ተወዳጅ ምርጫ"],[6,51000,"ቋሚ ልምድ"],[12,84000,"ምርጥ ዋጋ 💎"]],
+ feat:["Full gym facility access","Initial Assessment","Monthly Progress Check"]}];
+const f=n=>n.toLocaleString("en-US");
+document.getElementById("list").innerHTML=PK.map(p=>{const one=p.prices[0][1];
+ return `<section class="pk" id="${p.id}">${p.badge?`<span class="badge">${p.badge}</span>`:""}<h3>${p.icon} ${p.title}</h3>
+ <div class="short">${p.short}</div><div class="desc">${p.desc}</div><div class="pr">`+
+ p.prices.map(([m,v,n])=>{const sv=Math.floor((1-v/m/one)*100);
+  return `<div class="row"><div><b>${m} ${m==1?"Month":"Months"}</b><small>${n}${m>1&&sv>0&&p.id!="vip"?` <span class="save">• Save ${sv}%</span>`:""}</small></div><div class="price">${f(v)} <small>ETB</small></div></div>`}).join("")+
+ `</div><ul>${p.feat.map(x=>`<li>${x}</li>`).join("")}</ul></section>`}).join("");
+const $=i=>document.getElementById(i);
+$("addr").textContent=CFG.address;$("tel").textContent=CFG.phone;$("tel").href=$("call").href="tel:"+CFG.phone;
+$("map").href=CFG.map;$("reg").href=CFG.bot;
+</script></body></html>
